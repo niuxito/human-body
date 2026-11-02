@@ -27,3 +27,6 @@ secrets.*
 credentials.*
 .vercel
 .env*
+
+# Capturas y fotos sueltas
+photo_*

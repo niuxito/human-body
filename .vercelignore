@@ -8,3 +8,4 @@ docs/
 *.md
 !LICENSE*
 .git/
+photo_*
