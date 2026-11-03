@@ -4,6 +4,8 @@
 
 Interactive 3D atlas of the human body for educational use. It includes 934 anatomical structures in 11 systems, with layers you can toggle, per-system opacity, search, and a description card for each structure. **Available in Spanish and English**: the language is picked from your browser and can be switched with the ES/EN button (or `?lang=en`). The English cards are a translation of the Spanish originals and have not been reviewed by specialists.
 
+![The atlas rotating: skeleton, organs and muscles, with the layers panel on the left and the guide on the right](docs/atlas.gif)
+
 **Try it online:** https://anatomia.alexisparron.com (the deployed version adds the site's analytics; the code in this repository contains no trackers).
 
 ## Usage
